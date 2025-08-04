@@ -19,4 +19,4 @@ git config --global user.email "2300032656@kluniversity.in"
 git commit -m "Auto committed"
 
 # Push to remote main branch
-git push origin main
+git push -u origin main
